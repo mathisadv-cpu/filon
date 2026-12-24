@@ -272,6 +272,9 @@ pub fn install(m: &Miner, force: bool) -> Result<(), String> {
     if !force && verified_exe(m).is_ok() {
         return Ok(());
     }
+    if force && installed(m).is_some_and(|i| crate::mining::in_use(&dir(m, &i.version))) {
+        return Err(format!("{} est en marche : arrête le minage ou le benchmark avant de le réinstaller.", m.name));
+    }
     let bad = installed(m).map(|i| i.bad).unwrap_or_default();
     if store::load().auto_update {
         if let Ok(r) = latest_json(&m.repo).and_then(|v| pick_release(m, &v)) {

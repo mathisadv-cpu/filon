@@ -754,7 +754,11 @@ mod tests {
         std::thread::sleep(Duration::from_millis(300));
         assert!(c.try_wait().unwrap().is_none());
         drop(job);
-        std::thread::sleep(Duration::from_millis(300));
-        assert!(c.try_wait().unwrap().is_some());
+        // L'arrêt est asynchrone ; sans le job, ping durerait 30 s.
+        let t = Instant::now();
+        while c.try_wait().unwrap().is_none() {
+            assert!(t.elapsed() < Duration::from_secs(10), "le processus a survécu au job");
+            std::thread::sleep(Duration::from_millis(50));
+        }
     }
 }
