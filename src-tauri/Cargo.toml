@@ -1,6 +1,6 @@
 [package]
 name = "filon"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Filon : trouve quoi miner avec ton GPU, ton CPU et tes disques, puis lance le minage"
 license = "MIT"

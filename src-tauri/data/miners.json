@@ -330,8 +330,7 @@
      "amd",
      "nvidia",
      "intel"
-    ],
-    "bench": 1
+    ]
    },
    "fishhash": {
     "name": "fishhash",

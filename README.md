@@ -50,10 +50,10 @@ Ces chiffres décrivent l'instant présent. Le cours et la difficulté changent 
 | Mineur | Matériel | Frais | Essayé avec Filon |
 |---|---|---|---|
 | [BzMiner](https://github.com/bzminer/bzminer) | GPU | selon l'algorithme | oui, RX 9070 XT |
-| [SRBMiner-MULTI](https://github.com/doktor83/SRBMiner-Multi) | GPU, CPU | selon l'algorithme | oui, Ryzen 9 5950X |
+| [SRBMiner-MULTI](https://github.com/doktor83/SRBMiner-Multi) | GPU, CPU | selon l'algorithme | oui, RX 9070 XT et Ryzen 9 5950X |
 | [XMRig](https://github.com/xmrig/xmrig) | CPU | 1 % | oui, Ryzen 9 5950X |
 | [lolMiner](https://github.com/Lolliedieb/lolMiner-releases) | GPU | selon l'algorithme | incompatible avec la RX 9070 XT d'essai |
-| [WildRig Multi](https://github.com/andru-kun/wildrig-multi) | GPU | selon l'algorithme | incompatible avec la RX 9070 XT d'essai |
+| [WildRig Multi](https://github.com/andru-kun/wildrig-multi) | GPU | selon l'algorithme | en partie : la famille ProgPow échoue sur la RX 9070 XT |
 | [Rigel](https://github.com/rigelminer/rigel) | NVIDIA | selon l'algorithme | non |
 | [OneZeroMiner](https://github.com/OneZeroMiner/onezerominer) | NVIDIA | selon l'algorithme | non |
 

@@ -176,7 +176,7 @@ const VEND = { nvidia: 'NVIDIA', amd: 'AMD', intel: 'Intel', apple: 'Apple', arm
 const P = {
   async filon() {
     const hw = D.hardware, el = [];
-    el.push(head('Mon filon', `Cours et réseaux relevés ${ilya(M.at)}, électricité à ${nf(S.kwh)} ${S.currency} le kWh.`,
+    el.push(head('Mon filon', `Cours et réseaux relevés ${ilya(M.at)}, ${S.kwh ? `électricité à ${nf(S.kwh)} ${S.currency} le kWh` : 'électricité non comptée (prix du kWh à 0 dans Réglages)'}.`,
       B('Actualiser les cours', async () => { await refresh(); toast('Cours à jour.'); go(); })));
     const know = dash === 'gpu' ? hw.gpus.find(g => g.id) || hw.gpus[0] : hw.cpu;
     el.push(h('div', { class: 'rang', style: 'margin-bottom:18px' }, tabs([['gpu', 'Carte graphique'], ['cpu', 'Processeur'], ['disk', 'Disques']], dash, k => { dash = k; go(); }),
@@ -363,7 +363,7 @@ function walletsPage() {
 async function prefsPage() {
   const kwh = h('input', { type: 'number', step: 0.01, min: 0, max: 5, value: S.kwh }), cur = h('select', { value: S.currency }, ['EUR', 'USD', 'GBP', 'CHF', 'CAD'].map(x => h('option', { value: x }, x))),
     wk = h('input', { value: S.worker, maxlength: 24 }), au = h('input', { type: 'checkbox', checked: S.auto_update });
-  const save = async () => { S = await invoke('set_prefs', { kwh: +kwh.value, currency: cur.value, worker: wk.value, autoUpdate: au.checked }); toast('Réglages enregistrés.'); };
+  const save = async () => { if (kwh.value === '') throw 'Indique le prix du kWh, ou 0 si tu ne paies pas l’électricité.'; S = await invoke('set_prefs', { kwh: +kwh.value, currency: cur.value, worker: wk.value, autoUpdate: au.checked }); toast('Réglages enregistrés.'); };
   au.onchange = () => save().catch(err);
   const dz = h('div', {}, h('p', { class: 'doux' }, 'Vérification…'));
   const dset = add => async () => { const r = await invoke('defender_set', { add }); toast(r ? 'Exclusion en place.' : 'Exclusion retirée.'); go(); };

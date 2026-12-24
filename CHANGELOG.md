@@ -2,6 +2,13 @@
 
 Chaque version de Filon est décrite ici : ce qui est nouveau, ce qui change, ce qui est réparé. La même page est lisible dans l'application, menu Nouveautés.
 
+## 0.1.1, 24 décembre 2026
+
+### Réparé
+
+- Un prix du kWh laissé vide était enregistré comme 0, ce qui faisait disparaître le coût de l'électricité. Filon demande maintenant une valeur, et le classement signale quand l'électricité n'est pas comptée.
+- FiroPow n'est plus mesuré avec SRBMiner, qui ne donnait pas de résultat fiable pendant les essais.
+
 ## 0.1.0, 24 décembre 2026
 
 Première version publique.
