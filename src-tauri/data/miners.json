@@ -1,0 +1,1364 @@
+[
+ {
+  "id": "bzminer",
+  "name": "BzMiner",
+  "version": "101.01",
+  "repo": "bzminer/bzminer",
+  "url": "https://github.com/bzminer/bzminer/releases/download/v101.01/bzminer_v101.01_windows.zip",
+  "sha256": "fccbdb2ff907c069f416cbd1b3b59cea428532e27504f057851c2a778ec26f87",
+  "size": 165707262,
+  "exe": "bzminer.exe",
+  "tested": 1,
+  "api": "bz",
+  "user": "{wallet}.{worker}",
+  "mine": [
+   "-a",
+   "{algo}",
+   "-p",
+   "stratum+tcp://{host}",
+   "-w",
+   "{user}",
+   "--pass",
+   "{pass}"
+  ],
+  "bench": [
+   "-a",
+   "{algo}",
+   "--bench"
+  ],
+  "common": [
+   "-o",
+   "log",
+   "--no-color",
+   "--no-watchdog",
+   "--http_address",
+   "127.0.0.1",
+   "--http_port",
+   "{api}"
+  ],
+  "cpu": [
+   "--cpu",
+   "--nvidia",
+   "0",
+   "--amd",
+   "0",
+   "--intel",
+   "0",
+   "--igpu",
+   "0"
+  ],
+  "gpu": [
+   "--nvidia",
+   "--amd",
+   "--intel",
+   "--cpu",
+   "0",
+   "--igpu",
+   "0"
+  ],
+  "algos": {
+   "cuckaroo29": {
+    "name": "c29",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "octopus": {
+    "name": "cfx",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "cryptonight_gpu": {
+    "name": "cn/gpu",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "autolykos2": {
+    "name": "ergo",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "etchash": {
+    "name": "etchash",
+    "fee": 0.5,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "ethash": {
+    "name": "ethash",
+    "fee": 0.5,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "kawpow": {
+    "name": "kawpow",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "nebhash": {
+    "name": "nebhash",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "nexapow": {
+    "name": "nexa",
+    "fee": 2,
+    "hw": [
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "pearlhash": {
+    "name": "pearl",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "qpow": {
+    "name": "quantus",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "verushash": {
+    "name": "verus",
+    "fee": 1,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "warthog": {
+    "name": "warthog",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "xelishashv3": {
+    "name": "xelis",
+    "fee": 1,
+    "hw": [
+     "cpu",
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "randomzecnero": {
+    "name": "zecnero",
+    "fee": 1,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   }
+  }
+ },
+ {
+  "id": "srbminer",
+  "name": "SRBMiner-MULTI",
+  "version": "4.0.0",
+  "repo": "doktor83/SRBMiner-Multi",
+  "url": "https://github.com/doktor83/SRBMiner-Multi/releases/download/4.0.0/SRBMiner-Multi-4-0-0-win64.zip",
+  "sha256": "2cf59bcca70d534fd989ea265f5bf8e756b79e9b15a0e80c873368e80f2987f6",
+  "size": 30017748,
+  "exe": "SRBMiner-MULTI.exe",
+  "tested": 1,
+  "api": "srb",
+  "user": "{wallet}.{worker}",
+  "mine": [
+   "--algorithm",
+   "{algo}",
+   "--pool",
+   "{host}",
+   "--wallet",
+   "{user}",
+   "--password",
+   "{pass}"
+  ],
+  "bench": [
+   "--algorithm",
+   "{algo}",
+   "--pool",
+   "127.0.0.1:{mock}",
+   "--wallet",
+   "bench",
+   "--password",
+   "x"
+  ],
+  "common": [
+   "--api-enable",
+   "--api-port",
+   "{api}",
+   "--log-file",
+   "{log}"
+  ],
+  "cpu": [
+   "--disable-gpu"
+  ],
+  "gpu": [
+   "--disable-cpu"
+  ],
+  "algos": {
+   "autolykos2": {
+    "name": "autolykos2",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "blake3dcr": {
+    "name": "blake3_decred",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ]
+   },
+   "cryptonight_gpu": {
+    "name": "cryptonight_gpu",
+    "fee": 0.85,
+    "hw": [
+     "cpu",
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "curvehash": {
+    "name": "curvehash",
+    "fee": 0.85,
+    "hw": [
+     "cpu",
+     "amd"
+    ]
+   },
+   "emberpow": {
+    "name": "emberpow",
+    "fee": 0.85,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ]
+   },
+   "etchash": {
+    "name": "etchash",
+    "fee": 0.65,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "ethash": {
+    "name": "ethash",
+    "fee": 0.65,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "evrprogpow": {
+    "name": "evrprogpow",
+    "fee": 0.85,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "firopow": {
+    "name": "firopow",
+    "fee": 0.85,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "fishhash": {
+    "name": "fishhash",
+    "fee": 0,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ]
+   },
+   "flex": {
+    "name": "flex",
+    "fee": 2,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "ghostrider": {
+    "name": "ghostrider",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "kawpow": {
+    "name": "kawpow",
+    "fee": 0.85,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "meowpow": {
+    "name": "meowpow",
+    "fee": 0.85,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "mike": {
+    "name": "mike",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "minotaurx": {
+    "name": "minotaurx",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "nebhash": {
+    "name": "neb",
+    "fee": 1.5,
+    "hw": [
+     "amd",
+     "nvidia"
+    ]
+   },
+   "poseidon2b": {
+    "name": "noid",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia"
+    ]
+   },
+   "panthera": {
+    "name": "panthera",
+    "fee": 0,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "pearlhash": {
+    "name": "pearlhash",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia"
+    ]
+   },
+   "phihash": {
+    "name": "phihash",
+    "fee": 0.85,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "progpow_epic": {
+    "name": "progpow_epic",
+    "fee": 0.85,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ]
+   },
+   "progpowz": {
+    "name": "progpow_zano",
+    "fee": 0.85,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "qhash": {
+    "name": "qhash",
+    "fee": 1.5,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "qpow": {
+    "name": "quantus",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ]
+   },
+   "randomarq": {
+    "name": "randomarq",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "randomc64": {
+    "name": "randomc64",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "randomepic": {
+    "name": "randomepic",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "randomopca": {
+    "name": "randomopca",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "randomscash": {
+    "name": "randomscash",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "randomx": {
+    "name": "randomx",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "randomx2": {
+    "name": "randomx2",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "randomyada": {
+    "name": "randomyada",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "randomzecnero": {
+    "name": "randomzecnero",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "rinhash": {
+    "name": "rinhash",
+    "fee": 1,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "verthash": {
+    "name": "verthash",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ]
+   },
+   "xelishashv3": {
+    "name": "xelishashv3",
+    "fee": 1.5,
+    "hw": [
+     "cpu",
+     "amd",
+     "nvidia",
+     "intel"
+    ]
+   },
+   "xhash": {
+    "name": "xhash",
+    "fee": 3,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ]
+   },
+   "yescrypt": {
+    "name": "yescrypt",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "yescryptr16": {
+    "name": "yescryptr16",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "yescryptr32": {
+    "name": "yescryptr32",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "yescryptr8": {
+    "name": "yescryptr8",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "yespower": {
+    "name": "yespower",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "power2b": {
+    "name": "yespower2b",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "yespoweradvc": {
+    "name": "yespoweradvc",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "yespowermwc": {
+    "name": "yespowermwc",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "yespowerr16": {
+    "name": "yespowerr16",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "yespowersugar": {
+    "name": "yespowersugar",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "yespowertide": {
+    "name": "yespowertide",
+    "fee": 0.85,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "yespowerurx": {
+    "name": "yespowerurx",
+    "fee": 0,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   }
+  }
+ },
+ {
+  "id": "xmrig",
+  "name": "XMRig",
+  "version": "6.27.0",
+  "repo": "xmrig/xmrig",
+  "url": "https://github.com/xmrig/xmrig/releases/download/v6.27.0/xmrig-6.27.0-windows-x64.zip",
+  "sha256": "9511d0a00da3e7474e81bd7fb12ad58a8c95853cbd51fdc198fd2a05b6b74f34",
+  "size": 2836833,
+  "exe": "xmrig.exe",
+  "tested": 1,
+  "api": "xmrig",
+  "user": "{wallet}.{worker}",
+  "mine": [
+   "-a",
+   "{algo}",
+   "-o",
+   "{host}",
+   "-u",
+   "{user}",
+   "-p",
+   "{pass}",
+   "-k"
+  ],
+  "bench": [
+   "-a",
+   "{algo}",
+   "-o",
+   "127.0.0.1:{mock}",
+   "-u",
+   "bench",
+   "-p",
+   "x",
+   "-k"
+  ],
+  "common": [
+   "--no-color",
+   "--http-host=127.0.0.1",
+   "--http-port={api}",
+   "--api-worker-id=filon",
+   "--log-file={log}"
+  ],
+  "cpu": [],
+  "gpu": [],
+  "algos": {
+   "randomx": {
+    "name": "rx/0",
+    "fee": 1,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "randomx2": {
+    "name": "rx/2",
+    "fee": 1,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "randomarq": {
+    "name": "rx/arq",
+    "fee": 1,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "randomyada": {
+    "name": "rx/yada",
+    "fee": 1,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "ghostrider": {
+    "name": "gr",
+    "fee": 1,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   },
+   "chukwav2": {
+    "name": "argon2/chukwav2",
+    "fee": 1,
+    "hw": [
+     "cpu"
+    ],
+    "bench": 1
+   }
+  }
+ },
+ {
+  "id": "lolminer",
+  "name": "lolMiner",
+  "version": "1.98a",
+  "repo": "Lolliedieb/lolMiner-releases",
+  "url": "https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.98a/lolMiner_v1.98a_Win64.zip",
+  "sha256": "f2bbda2d2255155d50935967b8c55105b9aeefbd27cda3e8d01beaf535a16762",
+  "size": 12864745,
+  "exe": "lolMiner.exe",
+  "tested": 1,
+  "api": "lol",
+  "user": "{wallet}.{worker}",
+  "mine": [
+   "--algo",
+   "{algo}",
+   "--pool",
+   "{host}",
+   "--user",
+   "{user}",
+   "--pass",
+   "{pass}"
+  ],
+  "bench": [
+   "--benchmark",
+   "{algo}"
+  ],
+  "common": [
+   "--nocolor",
+   "--apihost",
+   "127.0.0.1",
+   "--apiport",
+   "{api}"
+  ],
+  "cpu": [],
+  "gpu": [],
+  "algos": {
+   "autolykos2": {
+    "name": "AUTOLYKOS2",
+    "fee": 1.5,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "beamhash3": {
+    "name": "BEAM-III",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "cuckoo29": {
+    "name": "C29AE",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "cuckatoo31": {
+    "name": "C31",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "cuckatoo32": {
+    "name": "C32",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "cuckaroo29": {
+    "name": "CR29",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "equihash144_5": {
+    "name": "EQUI144_5",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1,
+    "extra": [
+     "--pers",
+     "{pers}"
+    ]
+   },
+   "equihash192_7": {
+    "name": "EQUI192_7",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1,
+    "extra": [
+     "--pers",
+     "{pers}"
+    ]
+   },
+   "etchash": {
+    "name": "ETCHASH",
+    "fee": 0.7,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "ethash": {
+    "name": "ETHASH",
+    "fee": 0.7,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "fishhash": {
+    "name": "FISHHASH",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "karlsenhashv2": {
+    "name": "KARLSENV2",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "nexapow": {
+    "name": "NEXA",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "octopus": {
+    "name": "OCTOPUS",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "sha512256d": {
+    "name": "RADIANT",
+    "fee": 0.75,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   },
+   "sha3x": {
+    "name": "SHA3X",
+    "fee": 1,
+    "hw": [
+     "amd",
+     "nvidia"
+    ],
+    "bench": 1
+   }
+  }
+ },
+ {
+  "id": "wildrig",
+  "name": "WildRig Multi",
+  "version": "0.52.3",
+  "repo": "andru-kun/wildrig-multi",
+  "url": "https://github.com/andru-kun/wildrig-multi/releases/download/0.52.3/wildrig-multi-windows-0.52.3.zip",
+  "sha256": "f275e718378caad518a097b50d600aa33fa0b081d4d21fcb55c94564cd5355f0",
+  "size": 29550507,
+  "exe": "wildrig.exe",
+  "tested": 1,
+  "api": "xmrig",
+  "user": "{wallet}.{worker}",
+  "mine": [
+   "-a",
+   "{algo}",
+   "-o",
+   "stratum+tcp://{host}",
+   "-u",
+   "{user}",
+   "-p",
+   "{pass}"
+  ],
+  "bench": [
+   "-a",
+   "{algo}",
+   "--benchmark"
+  ],
+  "common": [
+   "--no-color",
+   "--api-port",
+   "{api}"
+  ],
+  "cpu": [],
+  "gpu": [],
+  "algos": {
+   "evrprogpow": {
+    "name": "evrprogpow",
+    "fee": 0.75,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "firopow": {
+    "name": "firopow",
+    "fee": 0.75,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "kawpow": {
+    "name": "kawpow",
+    "fee": 0.75,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "megabtx": {
+    "name": "megabtx",
+    "fee": 0,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "meowpow": {
+    "name": "meowpow",
+    "fee": 0.75,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "nexapow": {
+    "name": "nexapow",
+    "fee": 0.75,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "progpowz": {
+    "name": "progpowz",
+    "fee": 0.75,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "meraki": {
+    "name": "progpow-telestai",
+    "fee": 0.75,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "qhash": {
+    "name": "qhash",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "sha512256d": {
+    "name": "sha512256d",
+    "fee": 0,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "skydoge": {
+    "name": "skydoge",
+    "fee": 2,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "x16r": {
+    "name": "x16r",
+    "fee": 0,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "x16rt": {
+    "name": "x16rt",
+    "fee": 0,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   },
+   "x17": {
+    "name": "x17",
+    "fee": 0,
+    "hw": [
+     "amd",
+     "nvidia",
+     "intel"
+    ],
+    "bench": 1
+   }
+  }
+ },
+ {
+  "id": "rigel",
+  "name": "Rigel",
+  "version": "1.23.2",
+  "repo": "rigelminer/rigel",
+  "url": "https://github.com/rigelminer/rigel/releases/download/1.23.2/rigel-1.23.2-win.zip",
+  "sha256": "0a35d37504e2595f2cd9bb25ae69eae39625be6f0ebbdbaf7427d4c381a7fd79",
+  "size": 55741236,
+  "exe": "rigel.exe",
+  "tested": 0,
+  "api": "rigel",
+  "user": "{wallet}",
+  "mine": [
+   "-a",
+   "{algo}",
+   "-o",
+   "stratum+tcp://{host}",
+   "-u",
+   "{user}",
+   "-w",
+   "{worker}",
+   "-p",
+   "{pass}"
+  ],
+  "bench": [],
+  "common": [
+   "--no-tui",
+   "--api-bind",
+   "127.0.0.1:{api}"
+  ],
+  "cpu": [],
+  "gpu": [],
+  "algos": {
+   "abelhash": {
+    "name": "abelian",
+    "fee": 1,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "blake3alph": {
+    "name": "alephium",
+    "fee": 0.7,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "autolykos2": {
+    "name": "autolykos2",
+    "fee": 1,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "etchash": {
+    "name": "etchash",
+    "fee": 0.7,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "ethash": {
+    "name": "ethash",
+    "fee": 0.7,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "fishhash": {
+    "name": "fishhash",
+    "fee": 1,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "karlsenhashv2": {
+    "name": "karlsenhashv2",
+    "fee": 1,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "kawpow": {
+    "name": "kawpow",
+    "fee": 1,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "nexapow": {
+    "name": "nexapow",
+    "fee": 2,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "octopus": {
+    "name": "octopus",
+    "fee": 2,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "progpowz": {
+    "name": "progpowz",
+    "fee": 1,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "sha3x": {
+    "name": "sha3x",
+    "fee": 1,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "sha512256d": {
+    "name": "sha512256d",
+    "fee": 1,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "xelishashv3": {
+    "name": "xelishashv3",
+    "fee": 2,
+    "hw": [
+     "nvidia"
+    ]
+   }
+  }
+ },
+ {
+  "id": "onezero",
+  "name": "OneZeroMiner",
+  "version": "1.8.7",
+  "repo": "OneZeroMiner/onezerominer",
+  "url": "https://github.com/OneZeroMiner/onezerominer/releases/download/v1.8.7/onezerominer-win64-1.8.7.zip",
+  "sha256": "f3fea2c2a369376d573e8559b50b3a5b6ca23afcd2561115392bd7804c7c5720",
+  "size": 69502771,
+  "exe": "onezerominer.exe",
+  "tested": 0,
+  "api": "onezero",
+  "user": "{wallet}",
+  "mine": [
+   "-a",
+   "{algo}",
+   "-o",
+   "stratum+tcp://{host}",
+   "-w",
+   "{user}",
+   "--worker",
+   "{worker}",
+   "-p",
+   "{pass}"
+  ],
+  "bench": [],
+  "common": [
+   "--api-host",
+   "127.0.0.1",
+   "--api-port",
+   "{api}"
+  ],
+  "cpu": [],
+  "gpu": [],
+  "algos": {
+   "dynexsolve": {
+    "name": "dynex",
+    "fee": 2,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "xelishashv3": {
+    "name": "xelishashv3",
+    "fee": 2,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "cryptix_ox8": {
+    "name": "cryptix_ox8",
+    "fee": 2,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "qhash": {
+    "name": "qhash",
+    "fee": 2,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "pearlhash": {
+    "name": "pearlhash",
+    "fee": 2,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "qpow": {
+    "name": "quantus",
+    "fee": 2,
+    "hw": [
+     "nvidia"
+    ]
+   },
+   "poseidon2b": {
+    "name": "poseidon2b",
+    "fee": 2,
+    "hw": [
+     "nvidia"
+    ]
+   }
+  }
+ }
+]

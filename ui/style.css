@@ -1,0 +1,107 @@
+:root{
+  --roche:#e7e9e2; --craie:#f4f5f0; --strate:#d5d9ce; --trait:#bcc3b5;
+  --encre:#1b2724; --encre2:#53605b;
+  --malachite:#1f7a5c; --azurite:#2c5a94; --amethyste:#7a4b94; --or:#c98a12; --or-txt:#825400;
+  --perte:#a2402c; --famille:var(--malachite);
+  --titre:Bahnschrift,"DIN Alternate","Segoe UI Variable Display",sans-serif;
+  --texte:"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --roche:#18211f; --craie:#202b28; --strate:#2c3935; --trait:#43524c;
+  --encre:#e6eae2; --encre2:#a3b0a9;
+  --malachite:#45a884; --azurite:#6b9bd8; --amethyste:#b286cc; --or:#dda02c; --or-txt:#edb950; --perte:#e58a74;
+  color-scheme:dark;
+}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{display:grid;grid-template-columns:208px minmax(0,1fr);background:var(--roche);color:var(--encre);font:14px/1.5 var(--texte);overflow:hidden}
+h1,h2,h3{font-family:var(--titre);font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:30px} h2{font-size:20px} h3{font-size:16px}
+p{margin:0;max-width:72ch}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--famille);outline-offset:2px}
+.doux{color:var(--encre2)} .petit{font-size:12.5px} .num{font-variant-numeric:tabular-nums}
+.gain{color:var(--or-txt);font-weight:600} .perte{color:var(--perte)}
+
+/* navigation : l'échelle de profondeur d'une coupe */
+nav{background:var(--craie);border-right:1px solid var(--trait);padding:20px 0;display:flex;flex-direction:column;overflow:auto}
+.marque{display:flex;align-items:center;gap:10px;padding:0 18px 20px;font:600 23px var(--titre)}
+.marque svg{width:32px;height:32px;border-radius:7px}
+nav button{all:unset;cursor:pointer;padding:9px 18px;display:flex;justify-content:space-between;align-items:center;border-left:4px solid transparent}
+nav button:hover{background:var(--strate)}
+nav button:focus-visible{outline:2px solid var(--malachite);outline-offset:-2px}
+nav button[aria-current]{background:var(--roche);border-left-color:var(--c);font-weight:600}
+nav hr{border:0;border-top:1px solid var(--trait);margin:10px 18px;width:auto}
+nav .pied{margin-top:auto;padding:14px 18px 0}
+.pastille{width:9px;height:9px;border-radius:50%;background:var(--or)}
+
+main{overflow:auto;padding:28px 34px 60px;outline:none}
+.entete{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.entete p{margin-top:6px}
+.bloc{background:var(--craie);border:1px solid var(--trait);border-radius:6px;padding:18px 20px;margin-bottom:18px}
+.bloc>h2,.bloc>h3{margin-bottom:10px}
+.rang{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.pousse{margin-left:auto}
+
+button.b,select,input{font:inherit;color:inherit;border:1px solid var(--trait);background:var(--craie);border-radius:5px;height:36px;padding:0 12px;max-width:100%}
+input[type=checkbox],input[type=radio]{height:16px;width:16px;padding:0;accent-color:var(--famille);margin:0;flex:none}
+button.b{cursor:pointer;white-space:nowrap} button.b:hover{border-color:var(--encre2)}
+button.b:disabled{opacity:.5;cursor:default}
+button.fort{background:var(--famille);border-color:var(--famille);color:var(--craie);font-weight:600}
+@media (prefers-color-scheme:dark){button.fort{color:#101715}}
+button.stop{border-color:var(--perte);color:var(--perte)}
+button.lien{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+button.lien:focus-visible{outline:2px solid var(--famille)}
+label.champ{display:grid;gap:4px;font-size:12.5px;color:var(--encre2)} label.champ>*{color:var(--encre);font-size:14px}
+label.coche{display:inline-flex;gap:8px;align-items:center;cursor:pointer}
+.onglets{display:inline-flex;border:1px solid var(--trait);border-radius:5px;overflow:hidden}
+.onglets button{all:unset;cursor:pointer;padding:7px 15px;background:var(--craie)}
+.onglets button+button{border-left:1px solid var(--trait)}
+.onglets button[aria-pressed=true]{background:var(--famille);color:var(--craie);font-weight:600}
+.onglets button:focus-visible{outline:2px solid var(--encre);outline-offset:-3px}
+
+/* le meilleur filon */
+.filon{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;padding:24px;border-left:10px solid var(--or)}
+.filon.sec{border-left-color:var(--trait)}
+.filon .gros{font:600 42px/1.05 var(--titre)}
+.filon .actions{display:grid;gap:8px;justify-items:stretch}
+
+/* tables */
+.table{overflow-x:auto;border:1px solid var(--trait);border-radius:6px;background:var(--craie)}
+table{border-collapse:collapse;width:100%}
+th{font-weight:400;font-size:12.5px;color:var(--encre2);text-align:left;padding:9px 10px;border-bottom:1px solid var(--trait);white-space:nowrap;position:sticky;top:0;background:var(--craie)}
+th button{all:unset;cursor:pointer} th button:hover{color:var(--encre)} th button:focus-visible{outline:2px solid var(--famille)}
+th[aria-sort] button{color:var(--encre);font-weight:600}
+td{padding:9px 10px;border-bottom:1px solid var(--strate);vertical-align:middle}
+tbody tr:last-child td{border-bottom:0}
+tr.clic{cursor:pointer} tr.clic:hover td{background:var(--roche)}
+.d{text-align:right;white-space:nowrap}
+td .sous{display:block;font-size:12.5px;color:var(--encre2)}
+
+/* forage : revenu en or, part mangée par l'électricité en roche */
+.forage{position:relative;height:12px;width:clamp(90px,10vw,150px);background:none}
+.forage i{position:absolute;top:0;bottom:0;display:block}
+.forage .elec{background:var(--encre2);opacity:.55;left:0}
+.forage .net{background:var(--or);border-radius:0 4px 4px 0}
+.forage .manque{border:1px dashed var(--perte);border-left:0;border-radius:0 4px 4px 0}
+.legende{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--encre2)}
+.legende span::before{content:"";display:inline-block;width:14px;height:10px;margin-right:6px;background:var(--k);border:var(--kb,0)}
+.fiab{display:inline-block;font-size:12.5px;border-bottom:3px solid var(--k);white-space:nowrap}
+
+/* tiroir */
+#drawer{position:fixed;inset:0 0 0 auto;width:min(580px,94vw);background:var(--roche);border-left:1px solid var(--trait);box-shadow:-14px 0 40px #0004;overflow:auto;padding:24px;z-index:5}
+#drawer .bloc{padding:16px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0} dt{color:var(--encre2)} dd{margin:0;text-align:right;overflow-wrap:anywhere}
+ul.alerte{margin:12px 0 0;padding:10px 14px 10px 30px;background:var(--strate);border-radius:5px}
+pre.journal{background:#141b19;color:#cfd8d1;border-radius:5px;padding:12px;margin:12px 0 0;max-height:240px;overflow:auto;font:12px/1.45 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.barre{height:8px;background:var(--strate);border-radius:4px;overflow:hidden} .barre i{display:block;height:100%;background:var(--famille)}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 18px}
+.chiffres{display:flex;gap:34px;flex-wrap:wrap} .chiffres b{display:block;font:600 24px var(--titre)}
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--encre);color:var(--roche);padding:11px 18px;border-radius:5px;max-width:min(620px,90vw);z-index:9;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.vu{opacity:1}
+.notes h2{margin:22px 0 8px} .notes h3{margin:14px 0 4px} .notes ul{margin:4px 0;padding-left:20px}
+@media (max-width:1180px){.opt2{display:none}}
+@media (max-width:1080px){main{padding:22px 20px 50px}.opt{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
